@@ -36,6 +36,14 @@ Build complete Termux and Linux shell scripts directly on your Android phone wit
 
 ---
 
+<p align="center">
+  <a href="https://github.com/Alpha-Codex369/Bash-Block/raw/refs/heads/main/Bash%20Block.apk">
+    <img src="https://raw.githubusercontent.com/rubenpgrady/get-it-on-github/refs/heads/main/get-it-on-github.png" alt="Get it on GitHub" width="220" />
+  </a>
+</p>
+
+---
+
 ## Community & Support
 
 - **Developer:** DX-SIMU
