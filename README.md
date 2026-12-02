@@ -7,6 +7,14 @@ Build complete Termux and Linux shell scripts directly on your Android phone wit
 
 ---
 
+<p align="center">
+  <a href="https://github.com/Alpha-Codex369/Bash-Block/raw/refs/heads/main/Bash%20Block.apk">
+    <img src="https://img.shields.io/badge/DOWNLOAD-BASH%20BLOCK%20APK-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Bash Block APK" height="45" />
+  </a>
+</p>
+
+---
+
 ## Key Features
 
 - **Interlocking Visual Blocks:** Build scripts smoothly with Statement blocks, C-Blocks (`if...fi`, `for...done`, `while...done`), E-Blocks (`if...else...fi`), and side-by-side command chaining (`&&`, `|`, `||`, `;`).
